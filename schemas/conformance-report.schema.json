@@ -122,9 +122,13 @@
     "reviewer": {
       "type": "string",
       "minLength": 1
+    },
+    "schema_version": {
+      "const": "0.1.0"
     }
   },
   "required": [
+    "schema_version",
     "report_id",
     "zcs_version",
     "implementation_name",
