@@ -95,3 +95,10 @@ Threat models MUST cover prompt injection, untrusted tool output, worker identit
 ## Status and governance
 
 Initial draft only. This repository does not claim an industry-standard ratification, certified implementation, or completed conformance suite. Changes to normative requirements should include rationale, compatibility impact, examples, and versioning.
+
+## Machine-readable conformance assets
+
+- [Conformance report schema](schemas/conformance-report.schema.json): machine-readable implementation assessment.
+- [Synthetic report example](examples/conformance-report.example.json): all tests are marked NOT_RUN.
+- [Architecture and conformance model](docs/ARCHITECTURE.md).
+- [Repository descriptor](zerg-repository.json), [agent contract](AGENTS.md), and [LLM index](llms.txt).
