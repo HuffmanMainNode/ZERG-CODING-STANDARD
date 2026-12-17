@@ -1,17 +1,26 @@
-# Conformance Test Outline
+# ZCS Architecture and Conformance Model
 
-A conformance suite tests behavior, not documentation alone.
+## Specification layers
+1. Vocabulary and role definitions.
+2. Normative lifecycle and control domains.
+3. Required task, worker, and evidence properties.
+4. Maturity levels and conformance evidence.
+5. Threat model and operational considerations.
 
-Minimum groups:
-1. Contract validation rejects missing objective, permissions, outputs, or acceptance criteria.
-2. Authority checks reject worker self-escalation.
-3. Isolation proves a worker cannot modify protected unowned paths.
-4. Evidence distinguishes claimed completion from verified completion.
-5. Cancellation reaches runtime and child processes within documented bounds.
-6. Recovery restores a checkpoint without silently discarding committed artifacts.
-7. Resource limits reject work exceeding concurrency or budget.
-8. Provenance preserves source, worker, task, timestamp, artifact digest, and correction links.
-9. Injection tests treat malicious repository content as untrusted data.
-10. Independent review preserves disagreement instead of forcing consensus.
+## Requirement model
+Each normative requirement should have a stable identifier, strength (MUST/SHOULD/MAY), rationale, applicability, test method, and evidence expectation. Avoid requirements that cannot be evaluated or that rely solely on model self-report.
 
-Every result records version, environment, command, output, exit status, and limitations. Untested behavior is NOT_ASSESSED.
+## Conformance model
+An implementation declares its ZCS draft/version and supported capabilities. Conformance is evaluated through behavioral tests and evidence, not README claims. Report partial conformance and unsupported requirements explicitly.
+
+## Test families
+Contract validation; authority and revocation; isolation; scheduling and dependency handling; evidence provenance; cancellation; recovery; resource ceilings; prompt-injection resistance; privacy; independent review; and interoperability.
+
+## Maturity
+ZCS-0 through ZCS-4 are descriptive maturity stages, not certificates. Each level requires evidence for all mandatory controls at that level.
+
+## Change control
+Normative changes require rationale, affected requirement IDs, compatibility impact, updated examples, tests, and version policy. Preserve superseded language in revision history.
+
+## Status
+Draft specification. The conformance outline is a plan until executable test implementations and results are published.
